@@ -1,0 +1,33 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "noca",
+  "displayName": "Noca",
+  "version": "1.0.0",
+  "description": "Build and run Noca apps, forms, workflows, AI chatbots, documents, and live CRM/ERP integrations directly from Antigravity.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "List my Noca apps, flows, and connected business services",
+    "Build a customer intake form app in Noca and wire a flow to our CRM",
+    "Check recent Noca flow runs and debug any failures step by step"
+  ],
+  "author": {
+    "name": "hdmigdalor",
+    "url": "https://github.com/hdmigdalor"
+  },
+  "homepage": "https://noca.ai/mcp/",
+  "repository": "https://github.com/hdmigdalor/noca-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "noca",
+    "mcp",
+    "automation",
+    "workflows",
+    "forms",
+    "apps",
+    "chatbots",
+    "documents",
+    "salesforce",
+    "erp",
+    "crm"
+  ]
+}
